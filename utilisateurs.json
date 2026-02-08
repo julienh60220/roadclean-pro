@@ -1,0 +1,68 @@
+{
+    "SIMON": {
+        "pseudo": "SIMON",
+        "display_name": "SIMON",
+        "pin": "1234",
+        "points": 520,
+        "pref_couleur": "#524004",
+        "color_bg": "#cbcbbd",
+        "color_points_box": "#ffffff",
+        "avatar_style": "croodles",
+        "avatar_seed": "4097",
+        "avatar_url": "https://api.dicebear.com/7.x/croodles/svg?seed=4097",
+        "stats": {
+            "poids_retire": 0,
+            "co2_evite": 0
+        },
+        "historique_points": {
+            "2026-01-31": 40,
+            "2026-02-01": 500,
+            "2026-02-08": 520
+        },
+        "badges": [
+            "🌱 Éclaireur",
+            "🛡️ Protecteur"
+        ]
+    },
+    "TYTY": {
+        "pseudo": "TYTY",
+        "display_name": "TYTY",
+        "pin": "1234",
+        "points": 10,
+        "pref_couleur": "#0fd442",
+        "color_bg": "#f5f7fa",
+        "color_points_box": "#ffffff",
+        "avatar_style": "pixel-art",
+        "avatar_seed": "TYTY",
+        "avatar_url": "https://api.dicebear.com/7.x/pixel-art/svg?seed=TYTY",
+        "stats": {
+            "poids_retire": 0,
+            "co2_evite": 0
+        },
+        "historique_points": {
+            "2026-01-31": 10
+        },
+        "badges": [
+            "🌱 Premier Pas"
+        ]
+    },
+    "TYTY2": {
+        "pseudo": "TYTY2",
+        "display_name": "TYTY2",
+        "pin": "1234",
+        "points": 0,
+        "pref_couleur": "#0fd442",
+        "color_bg": "#f5f7fa",
+        "color_points_box": "#ffffff",
+        "avatar_style": "pixel-art",
+        "avatar_seed": "TYTY2",
+        "avatar_url": "https://api.dicebear.com/7.x/pixel-art/svg?seed=TYTY2",
+        "stats": {
+            "poids_retire": 0,
+            "co2_evite": 0
+        },
+        "historique_points": {
+            "2026-01-31": 0
+        }
+    }
+}
